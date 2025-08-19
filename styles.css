@@ -1,0 +1,110 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(180deg, #0b0e14 0%, #0b1526 100%);
+  color: #e6e8ee;
+  padding: 1rem;
+  min-height: 100vh;
+}
+
+/* MAIN */
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #111623;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* TITLE */
+#title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+}
+
+.text-title {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #9aa3b2;
+}
+
+/* IMG DIV */
+#img-div {
+  background: rgba(90, 169, 255, 0.06);
+  padding: 1rem;
+  border: 1px solid rgba(90, 169, 255, 0.25);
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* IMAGE (requisitos) */
+#image {
+  display: block;        /* ✅ requisito */
+  max-width: 100%;       /* ✅ requisito */
+  height: auto;          /* ✅ requisito */
+  margin: 0 auto;        /* ✅ centrado */
+  border-radius: 8px;
+  outline: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* IMG CAPTION */
+#img-caption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: #9aa3b2;
+  text-align: center;
+}
+
+/* TRIBUTE INFO */
+#tribute-info h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #5aa9ff;
+}
+
+#tribute-info ul {
+  margin-left: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+#tribute-info li {
+  margin-bottom: 0.5rem;
+  color: #e6e8ee;
+}
+
+/* Cita */
+.italic {
+  font-style: italic;
+  color: #9aa3b2;
+  margin: 1rem 0;
+}
+
+/* ENLACE TRIBUTO */
+#tribute-link {
+  color: #5aa9ff;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid rgba(90, 169, 255, 0.4);
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+#tribute-link:hover {
+  background: rgba(90, 169, 255, 0.1);
+  transform: translateY(-2px);
+}
